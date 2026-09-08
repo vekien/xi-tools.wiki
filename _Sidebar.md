@@ -3,6 +3,7 @@
 * [Home](Home)
 * [Before you start](Before-You-Start)
 * [How XI Tools works](How-XI-Tools-Works)
+* [AI assistants](AI-Assistants)
 
 ### Models
 
