@@ -1,8 +1,7 @@
 # Zones: Apply Editor Changes
 
-The GUI route. Edit visually in
-[xi-zone-editor](https://github.com/vekien/xi-zone-editor), export a change-set, apply
-it.
+The GUI route. Edit visually in the [level editor](Zones-Level-Editor), export a
+change-set, apply it.
 
 ## 1. Start the backend
 

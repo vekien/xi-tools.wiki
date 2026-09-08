@@ -33,6 +33,7 @@
 
 ### Zones
 
+* [The level editor](Zones-Level-Editor)
 * [Find a zone](Zones-Find-a-Zone)
 * [Export a zone](Zones-Export)
 * [Export zone objects](Zones-Export-Objects)
