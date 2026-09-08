@@ -5,7 +5,6 @@
 ```bash
 xi mount json
 xi mount json --all
-xi mount list
 xi mount search chocobo
 ```
 

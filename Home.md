@@ -23,7 +23,10 @@ etc, so many more. Each page will be specific to that 1 little goal.
 
 ## Start here
 
-**[Before You Start](Before-You-Start)** covers paths, the pivot folder and backups.
+**[Before You Start](Before-You-Start)** is the 60-second version.
+**[How XI Tools Works](How-XI-Tools-Works)** covers `.env`, the pivot folder, how DAT
+paths resolve, where exports land, and how to undo things.
+
 Everything else is standalone.
 
 | I want to… | Page |

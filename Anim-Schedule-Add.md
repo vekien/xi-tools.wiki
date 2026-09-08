@@ -21,7 +21,8 @@ tlk  ->  tlk0
 sit  ->  sit0
 ```
 
-Longer than 4 characters is rejected.
+A longer name is **silently truncated** to 4 characters — `specialmove` becomes
+`spec`. Check the result with `xi anim schedule list`.
 
 ## Options
 

@@ -33,8 +33,9 @@ ati0  ->  ati0     (already 4, already ends in a digit — used as-is)
 dead  ->  dead     (already 4)
 ```
 
-So the clip you imported as `tlk` is scheduled under the routine `tlk0`. Anything
-longer than 4 characters is rejected.
+So the clip you imported as `tlk` is scheduled under the routine `tlk0`. A longer name
+is **silently truncated** to 4 characters — `specialmove` becomes `spec`, with no
+warning. Check what you actually got with `schedule list`.
 
 Run `xi anim schedule list <dat>` to see the exact tags in a DAT.
 

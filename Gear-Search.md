@@ -28,9 +28,11 @@ xi gear search coat --slot body --output found.json
 ## List instead of search
 
 ```bash
-xi gear list
-xi gear json --race Mithra --slot hands
+xi gear json
+xi gear json Mithra hands
 ```
+
+(`xi gear list` also works but is a hidden legacy command.)
 
 `json` dumps the full registry — every gear model to DAT mapping. Big, but it's the
 authoritative map.
@@ -44,7 +46,8 @@ slot:
 xi entity look 01000d0822112221223122412251da6200701780 --resolve
 ```
 
-`--resolve` adds the DAT each slot resolves to. See
+`--resolve` adds the DAT each slot resolves to. (The `entity` group is hidden from
+`--help`, but this is the only way to decode a look string.) See
 [Bake an NPC Costume](Dats-Bake-an-NPC-Costume).
 
 ## Notes

@@ -26,7 +26,6 @@ correction node — editing raw effect positions does not.
 ## List what's in a DAT
 
 ```bash
-xi fx list ROM/1/41
 xi fx json ROM/1/41
 xi fx json ROM/1/41 --output exports/fx/rom_1_41.json
 xi fx json ROM/1/41 --opcodes --output fountain_full.json
@@ -37,11 +36,9 @@ when you're reverse-engineering rather than editing.
 
 `xi zone json ROM/1/41 --fx` gives the same dump from the zone group.
 
-## Inspect one
-
-```bash
-xi fx dump ROM/1/41 tki5
-```
+`xi fx list ROM/1/41` and `xi fx dump ROM/1/41 tki5` give a formatted listing and a
+single-effect dump. Both still work but are **hidden legacy commands** — `fx json` is the
+supported one.
 
 ## Names are labelled for you
 

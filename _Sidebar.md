@@ -2,6 +2,7 @@
 
 * [Home](Home)
 * [Before you start](Before-You-Start)
+* [How XI Tools works](How-XI-Tools-Works)
 
 ### Models
 

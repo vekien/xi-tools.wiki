@@ -11,17 +11,11 @@ xi zone search jeuno
 ## List every zone
 
 ```bash
-xi zone list
-xi zone list --search sarutabaruta
-xi zone list --rooms          # include unnamed room DATs
-xi zone list --dev            # include dev / prototype maps
-```
-
-## As JSON
-
-```bash
 xi zone json
-xi zone json -o web/leveleditor/zones.json
+xi zone json --search sarutabaruta
+xi zone json --rooms          # include unnamed room DATs
+xi zone json --dev            # include dev / prototype maps
+xi zone json --output web/leveleditor/zones.json
 ```
 
 ```json
@@ -40,9 +34,10 @@ current client.
 xi zone json ROM/1/41 --objects     # every placement record
 xi zone json ROM/1/41 --fx          # the zone's VFX generators
 xi zone json ROM/1/41 --tree        # raw section tree
-xi zone tree ROM/1/41               # same tree, formatted
-xi zone tree ROM/1/41 --weat        # just the weather / sky subtree
 ```
+
+`xi zone list` and `xi zone tree ROM/1/41 [--weat]` still work and give a formatted
+listing, but they are **hidden legacy commands** — prefer `zone json` and `zone search`.
 
 ## Zone companions
 
