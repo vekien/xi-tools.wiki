@@ -1,60 +1,69 @@
 ### Start here
 
 * [Home](Home)
-* [Before You Start](Before-You-Start)
+* [Before you start](Before-You-Start)
 
 ### Models
 
-* [Search for a Model](Models-Search)
-* [Export a Model](Models-Export)
-* [Import a Custom Model](Models-Import)
-* [Custom Mesh End-to-End](Models-Custom-Mesh-End-to-End)
+* [Search for a model](Models-Search)
+* [Export a model](Models-Export)
+* [Import a custom model](Models-Import)
+* [Custom mesh end-to-end](Models-Custom-Mesh-End-to-End)
 
 ### Animations
 
-* [List Animations](Anim-List)
-* [Export an Animation](Anim-Export)
-* [Import an Animation](Anim-Import)
-* [Layered Blend Animation](Anim-Layered-Blend)
-* [What Is a Schedule?](Anim-What-Is-a-Schedule)
-* [List Schedules](Anim-Schedule-List)
-* [Add a Schedule](Anim-Schedule-Add)
-* [Edit a Schedule](Anim-Schedule-Edit)
-* [Chain Clips in One Schedule](Anim-Schedule-Chain)
+* [List anims](Anim-List)
+* [Export an anim](Anim-Export)
+* [Import an anim](Anim-Import)
+* [Layered blend anim](Anim-Layered-Blend)
+
+### Animation Schedules
+
+* [What is a schedule](Anim-What-Is-a-Schedule)
+* [List schedules](Anim-Schedule-List)
+* [Add a schedule](Anim-Schedule-Add)
+* [Edit a schedule](Anim-Schedule-Edit)
+* [Chain clips in one schedule](Anim-Schedule-Chain)
 
 ### Gear
 
-* [Search for Gear](Gear-Search)
-* [Export a Gear Model](Gear-Export)
-* [Import a Gear Model](Gear-Import)
+* [Search for gear](Gear-Search)
+* [Export a gear model](Gear-Export)
+* [Import a gear model](Gear-Import)
 
 ### UI Graphics
 
-* [Edit UI Graphics](UI-Edit-Graphics)
+* [Edit UI graphics](UI-Edit-Graphics)
 * [Import in HD](UI-Import-In-HD)
-* [Import Options](UI-Import-Options)
-* [Reskin All Window Themes](UI-Reskin-All-Window-Themes)
+* [Import options](UI-Import-Options)
+* [Reskin all window themes](UI-Reskin-All-Window-Themes)
 
 ### Title Screen
 
-* [Move the Logo](Title-Move-the-Logo)
-* [Move the Main Menu](Title-Move-the-Main-Menu)
-* [Hide a Menu Item](Title-Hide-a-Menu-Item)
-* [Hide Wardrobe Badges](Title-Hide-Wardrobe-Badges)
-* [Move Expansion Logos](Title-Move-Expansion-Logos)
-* [Change the Opening Zone](Title-Change-the-Opening-Zone)
+* [Move the logo](Title-Move-the-Logo)
+* [Move expansion logos](Title-Move-Expansion-Logos)
+* [Hide wardrobe badges](Title-Hide-Wardrobe-Badges)
+* [Change the opening zone](Title-Change-the-Opening-Zone)
+
+### Title Menus
+
+* [Move the main menu](Title-Move-the-Main-Menu)
+* [Hide a menu item](Title-Hide-a-Menu-Item)
 
 ### FFXiMain
 
-* [Expand Model and Gear IDs](FFXiMain-Expand-Model-and-Gear-IDs)
-* [Expand Inventory to 120](FFXiMain-Expand-Inventory-to-120)
+* [Expand model & gear IDs](FFXiMain-Expand-Model-and-Gear-IDs)
+* [Expand inventory to 120](FFXiMain-Expand-Inventory-to-120)
 
-### Packages (xi dats)
+### Dat Packages
 
-* [The New Wizard](Dats-The-New-Wizard)
-* [Add Custom Gear](Dats-Add-Custom-Gear)
-* [Add a Custom Entity](Dats-Add-a-Custom-Entity)
-* [Add a Mount](Dats-Add-a-Mount)
-* [Bake an NPC Costume](Dats-Bake-an-NPC-Costume)
-* [Build a Project](Dats-Build-a-Project)
-* [Package for Distribution](Dats-Package-for-Distribution)
+* [The new wizard](Dats-The-New-Wizard)
+* [Add custom gear](Dats-Add-Custom-Gear)
+* [Add a custom entity](Dats-Add-a-Custom-Entity)
+* [Add a mount](Dats-Add-a-Mount)
+* [Bake an NPC costume](Dats-Bake-an-NPC-Costume)
+
+### Building & Shipping
+
+* [Build a project](Dats-Build-a-Project)
+* [Package for distribution](Dats-Package-for-Distribution)
