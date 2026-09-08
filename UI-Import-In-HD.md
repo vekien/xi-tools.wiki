@@ -3,6 +3,19 @@
 Keep a bigger PNG at its own resolution instead of letting it be squashed back to
 vanilla size.
 
+## Cheat sheet
+
+| Thing | Means |
+|---|---|
+| **src** | The rectangle cut **out of the texture** — `src W,H @ (X,Y)` in the output |
+| **dest** | The quad it's drawn into **on screen** |
+| **Upscale** | dest bigger than src. The vanilla default, and why UI art looks soft |
+| **`--hd`** | Keep the big texture **and** scale its src rects to match |
+
+Two things must change together — the texture *and* its src rects. Change only the
+texture and the rect still names the old extent, so the sprite renders **cropped to
+its top-left corner**. That's the failure mode with every other tool.
+
 ## Why a flag is needed
 
 UI sprites are drawn **magnified** — an expansion banner is a 240x48 slice of the

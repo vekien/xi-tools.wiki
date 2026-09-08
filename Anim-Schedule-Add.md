@@ -8,12 +8,27 @@ xi anim schedule add ROM9/25/40.DAT --clip sit0 --loop
 
 The clip must already be in the DAT. This adds the routine that plays it.
 
+## The tag
+
+`--tag` is the **routine tag** — the 4-character name a cutscene fires and the editor
+lists. It defaults to the clip name.
+
+A digit-less short name gets slot-numbered rather than space-padded, because the padded
+form breaks exact tag matching in the editor:
+
+```
+tlk  ->  tlk0
+sit  ->  sit0
+```
+
+Longer than 4 characters is rejected.
+
 ## Options
 
 | Flag | Default | What it does |
 |---|---|---|
 | `--clip NAME` | required | The clip to play |
-| `--tag NAME` | the clip name | The routine tag the cutscene fires. Max 4 chars |
+| `--tag NAME` | the clip name | The routine tag the cutscene fires. Up to 4 chars |
 | `--loop` / `--no-loop` | `--loop` | Loop forever, or play once and hold |
 | `--loops N` | — | Exact count. `0` is forever. Overrides `--loop` |
 | `--blend N` | `15` | Crossfade in and out, in frames |

@@ -25,6 +25,18 @@ xi anim schedule create rom9/25/40 --tag sit0 --clip sitd --clip siti
 Order matters — that's play order. `sitd` (sit down) runs once, then `siti` (sitting
 idle) loops forever.
 
+## Options
+
+| Option | Default | Description |
+|---|---|---|
+| `--tag NAME` | wizard prompts | Routine tag the cutscene fires, up to 4 chars. **Required** with `--clip` |
+| `--clip NAME` | wizard prompts | A clip to chain, in play order. Repeat once per clip |
+| `--loop-last` / `--no-loop-last` | `--loop-last` | Loop the final clip forever, vs play once and hold |
+| `--blend N` | `15` | Crossfade into the first clip and out of the last, in frames (30/s) |
+
+`--tag` is the 4-character routine name — a digit-less short name is slot-numbered
+(`sit` becomes `sit0`). See [Edit a Schedule](Anim-Schedule-Edit#the-two-arguments).
+
 ## What it decides for you
 
 | | |

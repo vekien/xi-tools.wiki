@@ -2,6 +2,19 @@
 
 Pull the textures out of a UI DAT as PNGs, edit them, put them back.
 
+## Cheat sheet
+
+| Thing | Rule |
+|---|---|
+| **Texture size** | Fixed by the game's layout, **not** by your PNG. Import resamples to fit |
+| **A bigger PNG** | Gets squashed back down — unless you pass `--hd` |
+| **Sprite rects** | The region of the texture actually drawn. `--hd` scales them with it |
+| **Alpha** | Stored at half scale. `sx` brightens it for editing, import undoes that |
+
+A UI texture is a sheet; sprites cut rectangles out of it. Resizing the sheet without
+resizing those rectangles renders the sprite cropped to its top-left corner — which is
+why [`--hd`](UI-Import-In-HD) exists.
+
 ## The loop
 
 ```bash

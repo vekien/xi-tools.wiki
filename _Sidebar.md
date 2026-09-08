@@ -1,7 +1,6 @@
 ### Start here
 
 * [Home](Home)
-* [Getting Started](Getting-Started)
 * [Before You Start](Before-You-Start)
 
 ### Models

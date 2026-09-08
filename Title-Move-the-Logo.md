@@ -1,9 +1,29 @@
 # Title: Move the Logo
 
 The login screen's logos, banners and copyright line are **sprites** in
-`ROM/119/50.DAT`. Each one has a destination quad (where it lands on screen) and a
-source rect (which part of the texture fills it). Moving one means rewriting its
-destination quad.
+`ROM/119/50.DAT`. Moving one means rewriting its destination quad.
+
+## Cheat sheet
+
+Every sprite is **two rectangles**: a *source* rect cut out of the texture, drawn into
+a *destination* quad on screen.
+
+| Term | Means | Flag |
+|---|---|---|
+| **TL** | Top-Left corner | `--dest-tl X,Y` |
+| **BR** | Bottom-Right corner | `--dest-br X,Y` |
+| **dest** | Where it lands **on screen**, in screen pixels | `--dest-tl` + `--dest-br` |
+| **src** | Which part **of the texture** fills it | `--src-xy X,Y` + `--src-wh W,H` |
+
+* **dest** sets position *and* size. A taller quad stretches the sprite.
+* **src** picks the artwork. Leave it alone to keep drawing the same region.
+* Corners are **inclusive** — a whole 256x256 texture is `src 255x255 @ (0,0)`.
+
+The dest is usually **bigger** than the src, so the game upscales. Enlarging the
+texture alone does nothing — the src rect still names the old extent, so you get the
+top-left corner cropped. See [Import in HD](UI-Import-In-HD).
+
+---
 
 Set the path once so the commands stay short:
 

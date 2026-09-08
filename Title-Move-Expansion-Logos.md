@@ -3,6 +3,18 @@
 The banner column down the right of the login screen is a stack of sprites on the
 `ex1us`, `ex2us` and `ex5us` textures. `20logo` is the left panel.
 
+## Cheat sheet
+
+| Term | Means | Flag |
+|---|---|---|
+| **TL** | Top-Left corner | `--dest-tl X,Y` |
+| **BR** | Bottom-Right corner | `--dest-br X,Y` |
+| **dest** | Where it lands **on screen** | `--dest-tl` + `--dest-br` |
+| **src** | Which part **of the texture** fills it | `--src-xy X,Y` + `--src-wh W,H` |
+
+Corners are inclusive. Full detail on
+[Move the Logo](Title-Move-the-Logo#cheat-sheet).
+
 ```bash
 set DAT50=D:\cexi\catseyexi-client\Ashita\polplugins\DATs\catseyexi\ROM\119\50.dat
 ```
