@@ -52,6 +52,22 @@
 * [Footstep sounds](Zones-Footsteps)
 * [Server navmesh](Zones-Navmesh)
 
+### Zone FX
+
+* [What are effects?](FX-What-Are-Effects)
+* [Edit an effect](FX-Edit-an-Effect)
+* [Copy an effect](FX-Copy-an-Effect)
+* [Delete an effect](FX-Delete-an-Effect)
+* [Export an effect](FX-Export-an-Effect)
+
+### Events & Cutscenes
+
+* [How events work](Events-How-They-Work)
+* [Read an event](Events-Read-an-Event)
+* [Decompile and recompile](Events-Decompile-and-Recompile)
+* [Author dialogue](Events-Author-Dialogue)
+* [Cutscenes](Events-Cutscenes)
+
 ### Custom Zones
 
 * [Create a new zone](Zones-New-Zone)
@@ -76,6 +92,20 @@
 
 * [Move the main menu](Title-Move-the-Main-Menu)
 * [Hide a menu item](Title-Hide-a-Menu-Item)
+
+### Mounts
+
+* [How mounts work](Mounts-How-They-Work)
+* [List and export](Mounts-List-and-Export)
+* [Replace a model](Mounts-Replace-a-Model)
+* [Delete a mount](Mounts-Delete)
+
+### Audio
+
+* [Browse and export](Audio-Browse-and-Export)
+* [Export everything](Audio-Export-Everything)
+* [Find where a sound is used](Audio-Find-Sound-Usage)
+* [Import a sound](Audio-Import-a-Sound)
 
 ### FFXiMain
 

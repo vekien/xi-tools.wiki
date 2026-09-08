@@ -28,9 +28,13 @@ which is why deleting is safe and re-runnable.
 ## List what's in there
 
 ```bash
+xi object json ROM/1/41
 xi zone json ROM/1/41 --objects
 xi zone json ROM/1/41 --objects -o placements.json
 ```
+
+`xi object json` and `xi zone json --objects` give the same placement records from the
+two command groups.
 
 ## Undo
 
