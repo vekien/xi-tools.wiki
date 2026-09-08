@@ -37,6 +37,7 @@ Produces a valid PE you can load in Ghidra or IDA.
 ```bash
 xi dll ffximain pack --template "FFXiMain.dll" --unpacked FFXiMain_patched.dll --output "FFXiMain.dll"
 xi dll polcore pack --template polcore.dll --unpacked polcore_patched.dll --output polcore.dll
+xi dll app pack --template app.dll --unpacked app_patched.dll --output app.dll
 ```
 
 | Option | Meaning |

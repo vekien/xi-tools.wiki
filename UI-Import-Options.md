@@ -2,6 +2,19 @@
 
 Flags for `xi ui tex si` beyond the basic import.
 
+## The long-form commands
+
+`sx` and `si` are shortcuts that derive the working folder from the DAT path. The
+long forms take it explicitly:
+
+```bash
+xi ui tex list ROM/119/50.DAT
+xi ui tex export ROM/119/50.DAT --output-dir exports/ui/50
+xi ui tex import ROM/119/50.DAT exports/ui/50
+```
+
+`--format` and `--all-themes` exist **only** on `si`, not on `import`.
+
 ## Write to a different DAT
 
 ```bash

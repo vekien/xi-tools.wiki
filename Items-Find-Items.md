@@ -33,7 +33,17 @@ Faster, and avoids matches from other categories.
 | `weapon` | 16384–23039 | Weapons |
 | `custom` | 30720–57343 | Custom server items |
 
-There's also `mount`, which delegates to the [mount commands](Mounts-How-They-Work).
+There's also `mount`, which delegates to the [mount commands](Mounts-How-They-Work) —
+same behaviour, reachable from either group:
+
+```bash
+xi ui items mount list
+xi ui items mount search chocobo
+xi ui items mount export 50
+xi ui items mount export-all
+xi ui items mount import
+xi ui items mount inject
+```
 
 ## Dump everything
 

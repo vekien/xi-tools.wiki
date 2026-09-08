@@ -5,6 +5,17 @@ xi ui items custom inject new_items.json --dry-run
 xi ui items custom inject new_items.json
 ```
 
+Every type supports it:
+
+```bash
+xi ui items general inject
+xi ui items consumable inject
+xi ui items puppet inject
+xi ui items armor inject
+xi ui items weapon inject
+xi ui items custom inject
+```
+
 `inject` adds **brand-new** items into free slots. (`import` only patches existing ones —
 see [Edit an item](Items-Edit-an-Item).)
 
@@ -53,11 +64,16 @@ Injected 3 item(s) at IDs [30721, 30722, 30723]
 ## `new` is not implemented
 
 ```bash
+xi ui items general new
+xi ui items consumable new
+xi ui items puppet new
 xi ui items armor new
-# Error: Not yet implemented.
+xi ui items weapon new
+xi ui items custom new
 ```
 
-The interactive wizard is a stub on every type. Use `inject` with a JSON file.
+Every one of those raises `Error: Not yet implemented.` The interactive wizard is a stub
+on all six types — use `inject` with a JSON file instead.
 
 ## The server still needs to know
 

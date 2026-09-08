@@ -29,15 +29,49 @@ Write the readable form and the numeric form is regenerated for you.
 
 ## Per type
 
-Every type takes the same commands:
+Every type takes the same six commands — `export`, `import`, `inject`, `json`, `search`
+and `new`. Export:
 
 ```bash
-xi ui items armor export      / import
-xi ui items weapon export     / import
-xi ui items general export    / import
-xi ui items consumable export / import
-xi ui items puppet export     / import
-xi ui items custom export     / import
+xi ui items general export
+xi ui items consumable export
+xi ui items puppet export
+xi ui items armor export
+xi ui items weapon export
+xi ui items custom export
+```
+
+Import the edits back:
+
+```bash
+xi ui items general import
+xi ui items consumable import
+xi ui items puppet import
+xi ui items armor import
+xi ui items weapon import
+xi ui items custom import
+```
+
+Search within one type:
+
+```bash
+xi ui items general search
+xi ui items consumable search
+xi ui items puppet search
+xi ui items armor search
+xi ui items weapon search
+xi ui items custom search
+```
+
+The deeper per-type dump, including undecoded header bytes:
+
+```bash
+xi ui items general json
+xi ui items consumable json
+xi ui items puppet json
+xi ui items armor json
+xi ui items weapon json
+xi ui items custom json
 ```
 
 ## A minimal edit file
