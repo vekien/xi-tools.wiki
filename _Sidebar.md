@@ -31,6 +31,32 @@
 * [Export a gear model](Gear-Export)
 * [Import a gear model](Gear-Import)
 
+### Zones
+
+* [Find a zone](Zones-Find-a-Zone)
+* [Export a zone](Zones-Export)
+* [Export zone objects](Zones-Export-Objects)
+* [Import a zone](Zones-Import)
+* [Apply editor changes](Zones-Editor-Changes)
+
+### Zone Objects
+
+* [Add a prop](Objects-Add-a-Prop)
+* [Move and clone](Objects-Move-and-Clone)
+* [Replace and delete](Objects-Replace-and-Delete)
+
+### Collision & Nav
+
+* [Collision mesh](Zones-Collision)
+* [Footstep sounds](Zones-Footsteps)
+* [Server navmesh](Zones-Navmesh)
+
+### Custom Zones
+
+* [Create a new zone](Zones-New-Zone)
+* [Package a zone](Zones-Package)
+* [Reset or delete a zone](Zones-Reset-and-Delete)
+
 ### UI Graphics
 
 * [Edit UI graphics](UI-Edit-Graphics)

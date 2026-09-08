@@ -28,6 +28,9 @@ Everything else is standalone.
 
 | I want to… | Page |
 |---|---|
+| Export a zone to FBX | [Export a zone](Zones-Export) |
+| Add a prop to a zone | [Add a prop](Objects-Add-a-Prop) |
+| Build a custom zone | [Create a new zone](Zones-New-Zone) |
 | Find which DAT holds a model | [Search for a Model](Models-Search) |
 | Get a model into Blender | [Export a Model](Models-Export) |
 | Put a custom 3D model in the game | [Custom Mesh End-to-End](Models-Custom-Mesh-End-to-End) |
