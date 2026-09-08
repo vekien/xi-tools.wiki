@@ -28,6 +28,17 @@ xi ui tex si "ROM\0\21.DAT" --all-themes
 Writes your edited art into **all 8 DATs**, matching textures by name (each DAT
 stores them in a different order, so name matching is what makes this safe).
 
+## Ship it as a theme
+
+```bash
+xi launcher ui-themes "Midnight"
+xi launcher ui-themes "Midnight" --no-zip --force
+```
+
+Packages the current 8 skin DATs into `launcher/ui-themes/<NAME>/ROM/0/` and zips it,
+ready to release as a variation. `--no-zip` skips the archive; `--force` overwrites an
+existing name.
+
 ## Notes
 
 * `--all-themes` only works on the `ROM/0/14`–`ROM/0/21` set. Anywhere else it errors.

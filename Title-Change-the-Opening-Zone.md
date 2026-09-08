@@ -46,6 +46,19 @@ xi title camera export --section 12
 xi title camera import
 ```
 
+For everything at once — cameras, timing and the UI inventory — use the full export:
+
+```bash
+xi title export data.json
+xi title export data.json --section 12
+xi title import data.json
+xi title import data.json --timing
+```
+
+`title export` writes `exports/title/data.json`; `title import` reads it back. Add
+`--timing` to also write the timing records. `title camera export/import` is the slim
+cameras-only pair.
+
 Each keyframe:
 
 ```json

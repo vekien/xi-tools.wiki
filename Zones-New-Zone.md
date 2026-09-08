@@ -52,6 +52,32 @@ when the source has no sky subtree.
 
 So: outdoor zone → outdoor template. There's no shortcut.
 
+## Build from a designer manifest
+
+```bash
+xi zone build-from-manifest build_manifest.json
+```
+
+Assembles a custom zone DAT from a Godot designer's `build_manifest.json` — pulls each
+placed object's mesh from its source biome zone and injects mesh, textures and a
+registered placement into the base template, written in place.
+
+`--biome` / `--size` (matching the Godot designer) give a clean, walkable, only-your-stuff
+plot. The walkable grid **is** the floor, so floor tiles aren't rendered unless you pass
+`--render-tiles`.
+
+## Prototype zones
+
+A pre-production zone stores placements at a different record size than the retail client
+reads, so most objects render missing or misplaced:
+
+```bash
+xi zone patch-proto ROM/0/41
+```
+
+Safe to re-run — an already-converted zone is skipped. See
+[Recover a cut zone](Diagnostics-Zone-Recovery).
+
 ## Server scaffolding on its own
 
 ```bash

@@ -31,6 +31,28 @@ xi gear export HumeMale body 0
 xi gear import HumeMale body 0 hume_body_edited.glb
 ```
 
+## Recolour in place
+
+```bash
+xi gear edit HumeMale body 0
+```
+
+Edits a gear model's textures **in place** under `FFXI_DIR`, keeping a one-time `.bak`.
+Every item sharing that model id gets the new look — no addon needed, but the original
+and the edit can't coexist.
+
+To mint a **new** model id and leave the original intact, use the package route below.
+
+## Apply a particle-editor config
+
+```bash
+xi gear import-json ridill_config.json
+xi gear import-json my_weapon.json --overlay /path/to/DATs/ffxi-hd
+```
+
+Builds a modified weapon DAT straight into the XIPivot overlay. No table changes and no
+gear setup required.
+
 ## Replacing vs adding
 
 This **replaces** an existing gear model in place. That's fine for reskinning

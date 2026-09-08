@@ -68,6 +68,15 @@ xi mesh export ROM/7/97 --alpha-scale 1.0     # raw FFXI alpha
 xi mesh export ROM/7/97 --alpha-scale 3.0     # force more opacity
 ```
 
+## Just the metadata
+
+```bash
+xi mesh json ROM/7/97
+xi mesh json ROM/7/97 --output mesh.json
+```
+
+Mesh section info as JSON, without extracting anything.
+
 ## Notes
 
 * No animation tracks are written here — this is the static mesh path. For editable

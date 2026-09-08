@@ -57,6 +57,15 @@ A table of each action's recorded result — model id, file id, DAT path. Result
 recorded **inline in the manifest**, so `projects/gyokko_mask.json` is self-describing.
 There's no side changelog file.
 
+## Read the manifest
+
+```bash
+xi dats json
+xi dats json projects/gyokko_mask.json --output normalized.json
+```
+
+Prints the normalized manifest — useful for checking what an action actually resolved to.
+
 ## Undo
 
 ```bash

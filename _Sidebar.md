@@ -87,12 +87,30 @@
 * [Package a zone](Zones-Package)
 * [Reset or delete a zone](Zones-Reset-and-Delete)
 
+### Items
+
+* [Find items](Items-Find-Items)
+* [Item icons](Items-Icons)
+* [Edit an item](Items-Edit-an-Item)
+* [Create items](Items-Create-Items)
+
+### Text & Spells
+
+* [Strings](Strings-Find-and-Edit)
+* [Spells and abilities](Spells-Find-and-Edit)
+
 ### UI Graphics
 
 * [Edit UI graphics](UI-Edit-Graphics)
 * [Import in HD](UI-Import-In-HD)
 * [Import options](UI-Import-Options)
 * [Reskin all window themes](UI-Reskin-All-Window-Themes)
+* [Layout positions](UI-Layout-Positions)
+
+### Textures
+
+* [Export and import](Textures-Export-and-Import)
+* [Convert DDS and PNG](Textures-Convert)
 
 ### Title Screen
 
@@ -124,6 +142,14 @@
 
 * [Expand model & gear IDs](FFXiMain-Expand-Model-and-Gear-IDs)
 * [Expand inventory to 120](FFXiMain-Expand-Inventory-to-120)
+* [Unpack and pack a DLL](DLL-Unpack-and-Pack)
+* [Inspect a DLL](DLL-Inspect)
+* [Signature patches](DLL-Signature-Patches)
+
+### FTABLE
+
+* [Inspect the tables](FTable-Inspect)
+* [Register and delete](FTable-Register-and-Delete)
 
 ### Dat Packages
 
@@ -137,3 +163,11 @@
 
 * [Build a project](Dats-Build-a-Project)
 * [Package for distribution](Dats-Package-for-Distribution)
+
+### Tools & Diagnostics
+
+* [Find and trace DATs](Diagnostics-Find-DATs)
+* [Recover a cut zone](Diagnostics-Zone-Recovery)
+* [Batch operations](Batch-Operations)
+* [Model viewer lists](Model-Viewer-Lists)
+* [Server tools](Server-Tools)
