@@ -18,7 +18,7 @@
 * [Import an anim](Anim-Import)
 * [Layered blend anim](Anim-Layered-Blend)
 
-### Animation Schedules
+### Animations: Schedules
 
 * [What is a schedule](Anim-What-Is-a-Schedule)
 * [List schedules](Anim-Schedule-List)
@@ -32,6 +32,13 @@
 * [Export a gear model](Gear-Export)
 * [Import a gear model](Gear-Import)
 
+### Items
+
+* [Find items](Items-Find-Items)
+* [Item icons](Items-Icons)
+* [Edit an item](Items-Edit-an-Item)
+* [Create items](Items-Create-Items)
+
 ### Zones
 
 * [The level editor](Zones-Level-Editor)
@@ -41,19 +48,19 @@
 * [Import a zone](Zones-Import)
 * [Apply editor changes](Zones-Editor-Changes)
 
-### Zone Objects
+### Zones: Objects
 
 * [Add a prop](Objects-Add-a-Prop)
 * [Move and clone](Objects-Move-and-Clone)
 * [Replace and delete](Objects-Replace-and-Delete)
 
-### Collision & Nav
+### Zones: Collision & Nav
 
 * [Collision mesh](Zones-Collision)
 * [Footstep sounds](Zones-Footsteps)
 * [Server navmesh](Zones-Navmesh)
 
-### Zone FX
+### Zones: FX
 
 * [What are effects?](FX-What-Are-Effects)
 * [Edit an effect](FX-Edit-an-Effect)
@@ -81,25 +88,14 @@
 * [Edit a line](Dialog-Edit-a-Line)
 * [Add new dialogue](Events-Author-Dialogue)
 
-### Custom Zones
+### Zones: Custom
 
 * [Create a new zone](Zones-New-Zone)
+* [Recover a cut zone](Diagnostics-Zone-Recovery)
 * [Package a zone](Zones-Package)
 * [Reset or delete a zone](Zones-Reset-and-Delete)
 
-### Items
-
-* [Find items](Items-Find-Items)
-* [Item icons](Items-Icons)
-* [Edit an item](Items-Edit-an-Item)
-* [Create items](Items-Create-Items)
-
-### Text & Spells
-
-* [Strings](Strings-Find-and-Edit)
-* [Spells and abilities](Spells-Find-and-Edit)
-
-### UI Graphics
+### UI: Graphics
 
 * [Edit UI graphics](UI-Edit-Graphics)
 * [Import in HD](UI-Import-In-HD)
@@ -107,22 +103,27 @@
 * [Reskin all window themes](UI-Reskin-All-Window-Themes)
 * [Layout positions](UI-Layout-Positions)
 
-### Textures
-
-* [Export and import](Textures-Export-and-Import)
-* [Convert DDS and PNG](Textures-Convert)
-
-### Title Screen
+### UI: Title Screen
 
 * [Move the logo](Title-Move-the-Logo)
 * [Move expansion logos](Title-Move-Expansion-Logos)
 * [Hide wardrobe badges](Title-Hide-Wardrobe-Badges)
 * [Change the opening zone](Title-Change-the-Opening-Zone)
 
-### Title Menus
+### UI: Title Menus
 
 * [Move the main menu](Title-Move-the-Main-Menu)
 * [Hide a menu item](Title-Hide-a-Menu-Item)
+
+### UI: Text & Spells
+
+* [Strings](Strings-Find-and-Edit)
+* [Spells and abilities](Spells-Find-and-Edit)
+
+### Textures
+
+* [Export and import](Textures-Export-and-Import)
+* [Convert DDS and PNG](Textures-Convert)
 
 ### Mounts
 
@@ -138,20 +139,23 @@
 * [Find where a sound is used](Audio-Find-Sound-Usage)
 * [Import a sound](Audio-Import-a-Sound)
 
-### FFXiMain
+### Client: FFXiMain
 
 * [Expand model & gear IDs](FFXiMain-Expand-Model-and-Gear-IDs)
 * [Expand inventory to 120](FFXiMain-Expand-Inventory-to-120)
+
+### Client: DLLs
+
 * [Unpack and pack a DLL](DLL-Unpack-and-Pack)
 * [Inspect a DLL](DLL-Inspect)
 * [Signature patches](DLL-Signature-Patches)
 
-### FTABLE
+### Client: FTABLE
 
 * [Inspect the tables](FTable-Inspect)
 * [Register and delete](FTable-Register-and-Delete)
 
-### Dat Packages
+### Packages
 
 * [The new wizard](Dats-The-New-Wizard)
 * [Add custom gear](Dats-Add-Custom-Gear)
@@ -159,7 +163,7 @@
 * [Add a mount](Dats-Add-a-Mount)
 * [Bake an NPC costume](Dats-Bake-an-NPC-Costume)
 
-### Building & Shipping
+### Packages: Build & Ship
 
 * [Build a project](Dats-Build-a-Project)
 * [Package for distribution](Dats-Package-for-Distribution)
@@ -167,7 +171,6 @@
 ### Tools & Diagnostics
 
 * [Find and trace DATs](Diagnostics-Find-DATs)
-* [Recover a cut zone](Diagnostics-Zone-Recovery)
 * [Batch operations](Batch-Operations)
 * [Model viewer lists](Model-Viewer-Lists)
 * [Server tools](Server-Tools)
