@@ -46,14 +46,7 @@ its uses and look at what they have in common.
 xi event npc list 243
 ```
 
-Ids, gaps, and the next free id. Read this before adding an NPC.
-
-```bash
-xi event npc add 243 "Specialization Master" --gap 10 --dry-run
-xi event npc add 243 "Specialization Master" --gap 10
-```
-
-`--gap` leaves room after the new id so later additions don't have to renumber.
+Ids, gaps, and the next free id — see [Add an NPC](Events-Add-an-NPC).
 
 ## Pre-flight a change
 
@@ -66,4 +59,5 @@ Checks before you compile.
 ## Next
 
 * [Decompile and recompile](Events-Decompile-and-Recompile)
-* [Author dialogue](Events-Author-Dialogue)
+* [Add an NPC](Events-Add-an-NPC)
+* [Add new dialogue](Events-Author-Dialogue)

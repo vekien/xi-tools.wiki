@@ -57,7 +57,7 @@ works.
 | Decompile an event to JSON | Works |
 | Recompile that JSON **byte-exact** | Works — proven across all 293 retail zones |
 | Author brand-new dialogue events | Works |
-| Author arbitrary new cutscenes | Partial — see [Cutscenes](Events-Cutscenes) |
+| Author arbitrary new cutscenes | Partial — see [Cutscenes](Cutscenes-How-They-Work) |
 
 ## A note on sources
 

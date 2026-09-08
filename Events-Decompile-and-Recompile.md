@@ -61,5 +61,5 @@ backups.
 
 ## Next
 
-* [Cutscenes](Events-Cutscenes)
+* [Cutscenes](Cutscenes-How-They-Work)
 * [Read an event](Events-Read-an-Event)

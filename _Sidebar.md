@@ -61,13 +61,25 @@
 * [Delete an effect](FX-Delete-an-Effect)
 * [Export an effect](FX-Export-an-Effect)
 
-### Events & Cutscenes
+### Zones: Events
 
 * [How events work](Events-How-They-Work)
 * [Read an event](Events-Read-an-Event)
 * [Decompile and recompile](Events-Decompile-and-Recompile)
-* [Author dialogue](Events-Author-Dialogue)
-* [Cutscenes](Events-Cutscenes)
+* [Add an NPC](Events-Add-an-NPC)
+
+### Zones: Cutscenes
+
+* [How cutscenes work](Cutscenes-How-They-Work)
+* [Export cutscenes](Cutscenes-Export)
+* [Compile a cutscene](Cutscenes-Compile)
+
+### Zones: Dialog
+
+* [How dialog works](Dialog-How-It-Works)
+* [Find dialog lines](Dialog-Find-Lines)
+* [Edit a line](Dialog-Edit-a-Line)
+* [Add new dialogue](Events-Author-Dialogue)
 
 ### Custom Zones
 
