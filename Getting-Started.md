@@ -1,8 +1,0 @@
-These wiki docs will be super byte sized guides/tutorials on how to do specific dat changes. 
-
-- Want to edit some icons?
-- Want to add a new animaiton?
-- Want to export a zone to FBX?
-- Want to inject a new 3d model?
-
-etc, so many more. Each page will be specific to that 1 little goal.
