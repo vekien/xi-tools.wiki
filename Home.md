@@ -16,7 +16,7 @@ etc, so many more. Each page will be specific to that 1 little goal.
 
 ```
 ## AI Instructions
-- Read all of the docs in https://github.com/vekien/xi-tools/tree/main/docs
-- Understand the schema: https://github.com/vekien/xi-tools/tree/main/schema
-- Learn the skill: https://github.com/vekien/xi-tools/blob/main/.claude/skills/xitool/SKILL.md
+- Read all of the docs in /docs
+- Understand the schema: /schema
+- Learn the skill: /.claude/skills/xitool/SKILL.md
 ```
