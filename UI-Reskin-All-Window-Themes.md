@@ -32,7 +32,7 @@ stores them in a different order, so name matching is what makes this safe).
 
 * `--all-themes` only works on the `ROM/0/14`–`ROM/0/21` set. Anywhere else it errors.
 * It overwrites all 8 skins — the player's theme picker will show your design eight
-  times. That's the point, but it's not undoable without the `.base` files.
+  times. Not undoable without the `.base` files.
 * To keep 8 distinct designs, skip the flag and do each DAT on its own.
 
 ## Next

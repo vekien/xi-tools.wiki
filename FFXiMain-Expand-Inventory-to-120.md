@@ -55,7 +55,7 @@ unpack.
 
 ## Why this took 183 edits
 
-Worth knowing before you try to write your own patch.
+Relevant if you are writing your own patch.
 
 **The number 81 is encoded, not stored.** The client over-allocates each bag by one
 sentinel row, so the stride everywhere is 81. But `index = bag*81 + slot` compiles to

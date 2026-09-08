@@ -3,11 +3,11 @@
 Keep a bigger PNG at its own resolution instead of letting it be squashed back to
 vanilla size.
 
-## Why you need a flag for this
+## Why a flag is needed
 
-UI sprites are drawn **magnified** — an expansion banner is a 240×48 slice of the
-texture stretched across roughly 375×74 real pixels. A normal import fits your PNG
-down to the size the DAT already holds, so the upscale stays.
+UI sprites are drawn **magnified** — an expansion banner is a 240x48 slice of the
+texture stretched across roughly 375x74 real pixels. A normal import fits the PNG down
+to the size the DAT already holds, so the upscale stays.
 
 `--hd` keeps the larger texture *and* scales its sprite rectangles to match, turning
 that upscale into a downsample. Sharper, at the same on-screen size.

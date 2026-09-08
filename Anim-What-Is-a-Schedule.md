@@ -1,31 +1,26 @@
 # Anim: What Is a Schedule?
 
-Read this once before touching the other schedule pages.
+Background for the other schedule pages.
 
-## The problem
+## Clips vs routines
 
-You import a clip called `tlk`. It's in the DAT. It doesn't appear in the cutscene
-author's "Anim" dropdown, and nothing you do makes the NPC play it.
-
-That's not a bug. A cutscene fires animation with a 4-character **action tag**, and
-the client only ever schedules **routines** — never raw clips. A survey of nine zones
-of retail event DATs found routine tags exclusively (`clp0`, `tlk0`, `dead`, `sit2`),
-never a bare clip id like `at00`.
+A cutscene fires animation with a 4-character **action tag**, and the client only
+schedules **routines** — never raw clips. Retail event DATs use routine tags
+exclusively (`clp0`, `tlk0`, `dead`, `sit2`), never a bare clip id like `at00`.
 
 ```
-anim import    → adds the tlk CLIP      ← plays nothing on its own
-anim schedule  → adds the tlk0 ROUTINE  ← what a cutscene can actually fire
+anim import    -> adds the tlk CLIP      plays nothing on its own
+anim schedule  -> adds the tlk0 ROUTINE  what a cutscene can fire
 ```
 
-A **schedule** (routine) is a tiny wrapper: play this clip, for this long, this many
-times, fading in over this many frames. Wrapping the clip is what makes it selectable
-and playable.
+A **schedule** (routine) is a wrapper: play this clip, for this long, this many times,
+fading in over this many frames. An imported clip won't appear in the cutscene
+author's "Anim" dropdown until it's wrapped.
 
-## Loop is baked in
+## Loop is a property of the routine
 
-There's no loop toggle in the editor because looping isn't a property of the clip —
-it's a property of the routine. You set it when you create the schedule, or patch it
-afterwards with `schedule edit`.
+Not of the clip. That's why the editor has no loop toggle — set it when you create the
+schedule, or patch it later with `schedule edit`.
 
 | Setting | Meaning |
 |---|---|
@@ -45,15 +40,15 @@ afterwards with `schedule edit`.
 | `15` | The default |
 | `20` | Slow fade — retail `dead` |
 
-Split the two sides if you want:
+Split the two sides:
 
 ```bash
 --blend 8 --trans-out 20      # snappy entry, slow release
 ```
 
-**If your custom clip POPS instead of blending**, this is why. The routine is cloned
-from one of the model's existing routines, and snap-style donors like `corp` and
-`gurd` carry `0/0` on purpose. Set `--blend` explicitly.
+**A custom clip that POPS instead of blending** has inherited `0/0` from its donor.
+Routines are cloned from one of the model's existing routines, and snap-style donors
+like `corp` and `gurd` carry `0/0` by design. Set `--blend` explicitly.
 
 ## The four commands
 
@@ -67,7 +62,7 @@ from one of the model's existing routines, and snap-style donors like `corp` and
 ## After any schedule change
 
 Hard-refresh the editor with **Ctrl+Shift+R** so it re-fetches the routine list.
-Otherwise your new tag won't appear in the dropdown.
+Otherwise the new tag won't appear in the dropdown.
 
 ## Next
 

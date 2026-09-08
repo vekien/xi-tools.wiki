@@ -6,7 +6,7 @@ Do this **once** after a fresh client install, before you place any custom conte
 xi ftable expand
 ```
 
-That's it. It sets up both custom entity models and custom gear.
+Sets up both custom entity models and custom gear.
 
 ```bash
 xi ftable info

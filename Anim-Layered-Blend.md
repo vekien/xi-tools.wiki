@@ -2,19 +2,20 @@
 
 ## What layering means here
 
-Take one clip and put **part of another clip on top of it**.
+Layering puts **part of one clip on top of another**, writing the result as a new
+track. The base clip keeps running on every bone the layer doesn't drive.
 
-Say you want a talking idle. You already have `idl` (the character breathing and
-shifting weight) and `yap` (a jaw flapping). You don't want to re-animate the whole
-body — you want the idle to keep running everywhere except the jaw.
+* `--anim` is the **base** — copied whole.
+* `--layer` is the **overlay**.
+* `--bones` picks which bones the overlay is allowed to drive.
 
-So: `idl` is the **base**, `yap` is the **layer**, and `--bones` picks which bones the
-layer is allowed to drive. Everything else keeps the base's live motion.
+Example — a talking idle built from `idl` (breathing, shifting weight) and `yap` (jaw
+motion), without re-animating the body:
 
 ```
-base  idl   →  whole body, still moving
-layer yap   →  only bone0007 + bone0009 (the jaw)
-result tlk  →  idle body + talking jaw
+base  idl   ->  whole body, still moving
+layer yap   ->  only bone0007 + bone0009 (the jaw)
+result tlk  ->  idle body + talking jaw
 ```
 
 ## The command

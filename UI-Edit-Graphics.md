@@ -18,7 +18,7 @@ xi ui tex si ROM/119/50.DAT
 
 Rebuilds your edited PNGs back to DDS and imports them into the DAT.
 
-That's it. `sx` = simple extract, `si` = simple import. The export folder is derived
+`sx` = simple extract, `si` = simple import. The export folder is derived
 from the DAT path, so you never pass it.
 
 ## Useful DATs

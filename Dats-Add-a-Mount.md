@@ -34,8 +34,7 @@ More than just a model:
 * The key item `d_msg` override, if you added one
 * A **server snippet** emitted to `dats/server/`
 
-That last one is the bit people miss — the client half alone won't give players the
-mount.
+The server snippet matters: the client half alone will not give players the mount.
 
 ## The manifest action
 

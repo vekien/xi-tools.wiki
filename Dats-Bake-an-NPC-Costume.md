@@ -1,9 +1,10 @@
 # Dats: Bake an NPC Costume
 
-Build an NPC that looks like a **player** — a race wearing gear — without modelling
-anything. The wizard bakes one DAT out of the game's own data.
+How to bake an NPC costume using the `xi dats` wizard.
 
-This is the only content type with no prebuilt DAT to point at. It makes one.
+A costume is a race wearing gear, baked into a single entity DAT from the game's own
+data. Unlike the other content types, there's no prebuilt DAT to point at — the wizard
+makes one.
 
 **Prerequisite:** [Expand Model and Gear IDs](FFXiMain-Expand-Model-and-Gear-IDs) —
 the baked NPC is placed at a custom **entity** model id.

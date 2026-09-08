@@ -3,8 +3,8 @@
 The **Select / Create / Delete / Config / Back** strip is a menu, not artwork. It
 lives in `ROM/119/50.DAT` under the section tag `loby`.
 
-The good news: moving an element moves its **label too**. The client draws the caption
-relative to the element box, so there's no separate sprite to chase.
+Moving an element moves its **label too** — the client draws the caption relative to
+the element box, so there is no separate sprite to move.
 
 ```bash
 set DAT50=D:\cexi\catseyexi-client\Ashita\polplugins\DATs\catseyexi\ROM\119\50.dat

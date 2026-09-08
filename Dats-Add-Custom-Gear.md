@@ -62,7 +62,7 @@ Enter Model ID: 3000
 * Filenames are auto-numbered into the first free consecutive block, one block per
   slot.
 * **One model id is shared by the whole set.** Each slot has its own file id window, so
-  a set can sit at the same id in every slot. That's the point.
+  a set can sit at the same id in every slot.
 * Recommend `3000+`.
 
 ## Freeing slots again

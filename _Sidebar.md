@@ -4,22 +4,6 @@
 * [Getting Started](Getting-Started)
 * [Before You Start](Before-You-Start)
 
-### UI Graphics
-
-* [Edit UI Graphics](UI-Edit-Graphics)
-* [Import in HD](UI-Import-In-HD)
-* [Import Options](UI-Import-Options)
-* [Reskin All Window Themes](UI-Reskin-All-Window-Themes)
-
-### Title Screen
-
-* [Move the Logo](Title-Move-the-Logo)
-* [Move the Main Menu](Title-Move-the-Main-Menu)
-* [Hide a Menu Item](Title-Hide-a-Menu-Item)
-* [Hide Wardrobe Badges](Title-Hide-Wardrobe-Badges)
-* [Move Expansion Logos](Title-Move-Expansion-Logos)
-* [Change the Opening Zone](Title-Change-the-Opening-Zone)
-
 ### Models
 
 * [Search for a Model](Models-Search)
@@ -44,6 +28,22 @@
 * [Search for Gear](Gear-Search)
 * [Export a Gear Model](Gear-Export)
 * [Import a Gear Model](Gear-Import)
+
+### UI Graphics
+
+* [Edit UI Graphics](UI-Edit-Graphics)
+* [Import in HD](UI-Import-In-HD)
+* [Import Options](UI-Import-Options)
+* [Reskin All Window Themes](UI-Reskin-All-Window-Themes)
+
+### Title Screen
+
+* [Move the Logo](Title-Move-the-Logo)
+* [Move the Main Menu](Title-Move-the-Main-Menu)
+* [Hide a Menu Item](Title-Hide-a-Menu-Item)
+* [Hide Wardrobe Badges](Title-Hide-Wardrobe-Badges)
+* [Move Expansion Logos](Title-Move-Expansion-Logos)
+* [Change the Opening Zone](Title-Change-the-Opening-Zone)
 
 ### FFXiMain
 

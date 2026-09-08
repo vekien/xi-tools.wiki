@@ -60,7 +60,6 @@ xi anim schedule create rom9/25/40 --tag sit0 --clip sitd --clip siti --blend 20
 ## Gotcha
 
 **The editor's 3D preview only plays the first clip.** The full chain runs in game.
-Don't chase a preview bug that isn't there.
 
 ## Next
 

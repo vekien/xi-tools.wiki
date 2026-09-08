@@ -1,7 +1,5 @@
 # Before You Start
 
-Read once, then forget about it.
-
 ## The command is `xi`
 
 ```bash
