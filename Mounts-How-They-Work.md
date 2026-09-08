@@ -48,14 +48,18 @@ Six string DATs, in EN/JP pairs:
 The name and help tables being **sequential** means adding id 50 grows them to 51
 entries, with 39–49 as empty filler. Harmless — the menu only shows owned mounts.
 
-## The key-item category gotcha
+## Key items land in the Mounts category automatically
 
 Key items are filed into menu categories by **physical order in the table**, not by id
-range. Mount key items must sit immediately *before* the Mounts separator row.
+range — the menu walks the table and treats separator rows as category footers. So a
+mount key item has to sit immediately *before* the Mounts separator to show up under
+Key Items ▸ Mounts.
 
-Appending a key item to the end of the table makes it valid and owned, but files it
-under the wrong category — it won't appear under Key Items ▸ Mounts. The current tooling
-inserts into the right place; the old hidden `mount inject` did not.
+The tooling handles that: mount key-item blocks are inserted into the Mounts section,
+with the numeric id unchanged. Nothing for you to do.
+
+Verified on the project custom mount — id 50, key item 3122, EN and JP blocks each
+present once and sitting immediately before the Mounts separator.
 
 ## Next
 
